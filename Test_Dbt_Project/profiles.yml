@@ -1,0 +1,9 @@
+Test_Dbt_Project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: ACCOUNTADMIN
+      warehouse: TRANSFORMING
+      database: ANALYTICS
+      schema: PUBLIC
